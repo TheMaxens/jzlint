@@ -63,6 +63,7 @@ public enum EffectiveDate {
     OCSP_SHA1_SUNSET(ZonedDateTime.of(2022, 3, 4, 0, 0, 0, 0, ZoneId.of("UTC"))),
     CRL_REASON_CODE_UPDATE(ZonedDateTime.of(2020, 9, 30, 0, 0, 0, 0, ZoneId.of("UTC"))),
     SC62_EFFECTIVE_DATE(ZonedDateTime.of(2023, 9, 15, 0, 0, 0, 0, ZoneId.of("UTC"))),
+    SC081_FIRST_MILESTONE(ZonedDateTime.of(2026, 3, 15, 0, 0, 0, 0, ZoneId.of("UTC"))),
 
     TR_03109_4_V1_2_1(ZonedDateTime.of(2017, 9, 8, 0, 0, 0, 0, ZoneId.of("UTC")));
 

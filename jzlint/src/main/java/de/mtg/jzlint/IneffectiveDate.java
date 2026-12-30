@@ -10,6 +10,7 @@ public enum IneffectiveDate {
     CABFBRs_1_7_1_Date(ZonedDateTime.of(2020, 8, 20, 0, 0, 0, 0, ZoneId.of("UTC"))),
     CABFBRs_1_8_0_Date(ZonedDateTime.of(2021, 8, 21, 0, 0, 0, 0, ZoneId.of("UTC"))),
     SC62_EFFECTIVE_DATE(ZonedDateTime.of(2023, 9, 15, 0, 0, 0, 0, ZoneId.of("UTC"))),
+    SC081_SECOND_MILESTONE(ZonedDateTime.of(2027, 3, 15, 0, 0, 0, 0, ZoneId.of("UTC"))),
     CABFBRS_1_6_2_UNDERSCORE_PERMISSIBILITY_SUNSET_DATE(ZonedDateTime.of(2023, 9, 15, 0, 0, 0, 0, ZoneId.of("UTC")));
 
     private ZonedDateTime zonedDateTime;
