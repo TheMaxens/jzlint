@@ -58,6 +58,7 @@ JZLint implement several lints additionally to ZLint. This is the list of additi
 * e_smime_crldp_contains_uri_fullname
 * e_smime_ski_extension_critical
 * e_smime_subjectkeyidentifier_present
+* e_smime_validity_period_too_long
 * e_subject_rdns_correct_encoding
 * e_subject_rdns_maximum_length
 
